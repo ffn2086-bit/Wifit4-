@@ -1,0 +1,6 @@
+# Core UI uses the stdlib curses (ships with Termux's python + ncurses pkg)
+# Everything below is optional/pure-python so the project stays light in Termux.
+
+rich>=13.7.0        # used for report rendering / colorized text blocks
+tabulate>=0.9.0      # table formatting in sections & reports
+requests>=2.31.0     # optional: only used if AI analyzer is wired to a remote API

@@ -1,0 +1,34 @@
+[
+  {
+    "bssid": "DE:AD:BE:EF:00:01",
+    "essid": "LabNet-Open",
+    "channel": 6,
+    "encryption": "OPEN",
+    "signal": -40,
+    "wps": false
+  },
+  {
+    "bssid": "DE:AD:BE:EF:00:02",
+    "essid": "LabNet-WEP-Legacy",
+    "channel": 1,
+    "encryption": "WEP",
+    "signal": -55,
+    "wps": false
+  },
+  {
+    "bssid": "DE:AD:BE:EF:00:03",
+    "essid": "LabNet-WPA2-WPS",
+    "channel": 11,
+    "encryption": "WPA2",
+    "signal": -62,
+    "wps": true
+  },
+  {
+    "bssid": "DE:AD:BE:EF:00:04",
+    "essid": "LabNet-WPA3-Hardened",
+    "channel": 36,
+    "encryption": "WPA3",
+    "signal": -70,
+    "wps": false
+  }
+]
